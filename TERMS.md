@@ -1,16 +1,16 @@
 # Ape Quants Terms of Use
 
-*Last updated: November 23, 2026.*
+*Last updated: December 2, 2026.*
 
 Ape Quants is a game on Reddit run by Whimsy Ink LLC ("we"). By playing it you agree to these Terms and to our Privacy Policy, which covers what the game keeps about you. Reddit's own User Agreement and rules apply too. Ape Quants is not made or endorsed by Reddit.
 
 ## 1. For fun and learning only
 
-Ape Quants is a puzzle game about odds and how much to risk, for entertainment and education only. It is not financial, investment or trading advice, and nothing in it recommends any real trade. Jane Lane and the game's companies, founders and events are made up. Real commodities are named only for flavor, and there are no real prices or tickers. Real markets don't state their odds.
+Ape Quants is a puzzle game about odds and how much to risk, for entertainment and education only. It is not financial, investment or trading advice, and nothing in it recommends any real trade. Jane Lane and the game's companies and events are made up. Real commodities are named only for flavor, and there are no real prices or tickers. Real markets don't state their odds.
 
 ## 2. Play money only, not gambling
 
-Every number in the game is play money with no cash value: the $10,000 each ride starts with, everything it wins or loses, and every desk's bank. None of it, and no Moon, level or place on a board, can be bought, sold, cashed out or traded for money or anything of value. There's nothing to buy in the game. If that changes, these Terms will change first.
+Every number in the game is play money with no cash value: your bank, the $10,000 a ride starts with when your bank is low, everything a ride wins or loses, and any debt. None of it, and no Moon, level, flair or place on a board, can be bought, sold, cashed out or traded for money or anything of value. There's nothing to buy in the game. If that changes, these Terms will change first.
 
 ## 3. No betting on the game
 
@@ -22,11 +22,15 @@ You must be at least 13, and old enough to use Reddit where you live. It must be
 
 ## 5. The game
 
-Ape Quants is free. Your streak, your Moons and your places on the boards are saved with your Reddit account, separately in each community that has the game.
+Ape Quants is free. Each market and desk is open for a set time, shown in the game. You get one ride on each, and a ride still going at the close is sold at the close.
 
-Your username shows on the boards (TODAY, REKT, the Moon Wall and the desk boards), in the ticker, and on the post for any desk you open. The game comments as you only when you tap SHARE and confirm the exact text.
+A ride starts with your whole bank. When your bank is under $10,000, it starts with a fresh $10,000 instead, and what that ride ends at, less the $10,000, goes on your bank, so your bank can go below zero.
 
-You make a desk from the game's own choices: the odds, words picked from its lists and a bank. There's no free text.
+Your record (your streak, your Moons, your bank and your season rating) and your places on the boards and leaderboards are saved with your Reddit account, separately in each community that has the game.
+
+Your username shows on the boards and leaderboards, in the ticker, and on the post for any desk you open. The game acts on Reddit as you only when you tap to do so, and shows you what will happen first: SHARE posts a comment from your account, POST MY DESK posts your desk from your account, JOIN subscribes you to the community, and WEAR IT sets your flair in the community. Until Reddit approves the game for these, a comment or desk may show as posted by the game's account.
+
+When you make a desk, you set its odds and type its name and story, and it posts under your username. You can open up to 10 desks a day. Keep them clean: no links, no usernames or community names, no real people's names, and nothing illegal to post, derogatory toward any group of people, sexual or threatening. You're responsible for what you type, and by opening a desk you let us show its name and story in the game and on Reddit for as long as the desk exists. Moderators can remove any desk, and we may remove a desk or block its maker.
 
 We may change the rules, reset boards, or pause or retire any part of the game, or all of it, at any time, and progress can be lost.
 
